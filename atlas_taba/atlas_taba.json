@@ -1744,1369 +1744,1389 @@
         "x": 3600,
         "y": 1200
     },
-    "kar_c00404_r18": {
+    "kar_c00403_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3750,
+        "y": 1200
+    },
+    "kar_c00404_r18": {
+        "atlas": "atlas_taba_000.webp",
+        "x": 3900,
         "y": 1200
     },
     "kar_c00405_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1200
+        "x": 0,
+        "y": 1300
     },
     "kar_c00406_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1300
     },
     "kar_c00406_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1300
     },
     "kar_c00407_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1300
     },
     "kar_c00407_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1300
     },
     "kar_c00412_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1300
     },
     "kar_c00412_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1300
     },
     "kar_c00413_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1300
     },
     "kar_c00415_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1300
     },
     "kar_c00416_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1300
     },
     "kar_c00416_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1300
     },
     "kar_c00417_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1300
     },
     "kar_c00417_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1300
     },
     "kar_c00418_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1300
     },
     "kar_c00419_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1300
     },
     "kar_c00421_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1300
     },
     "kar_c00421_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1300
     },
     "kar_c00422_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1300
     },
     "kar_c00422_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1300
     },
     "kar_c00425_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1300
     },
     "kar_c00425_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1300
     },
     "kar_c00426_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1300
     },
     "kar_c00426_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1300
     },
     "kar_c00432_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1300
     },
     "kar_c00432_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1300
     },
     "kar_c00434_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1300
     },
     "kar_c00435_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1300
     },
     "kar_c00436_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1300
+        "x": 0,
+        "y": 1400
     },
     "kar_c00436_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1400
     },
     "kar_c00438_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1400
     },
     "kar_c00438_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1400
     },
     "kar_c00439_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1400
     },
     "kar_c00439_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1400
     },
     "kar_c00449_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1400
     },
     "kar_c00449_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1400
     },
     "kar_c00450_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1400
     },
     "kar_c00452_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1400
     },
     "kar_c00453_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1400
     },
     "kar_c00453_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1400
     },
     "kar_c00454_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1400
     },
     "kar_c00454_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1400
     },
     "kar_c00455_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1400
     },
     "kar_c00456_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1400
     },
     "kar_c00458_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1400
     },
     "kar_c00458_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1400
     },
     "kar_c00459_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1400
     },
     "kar_c00459_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1400
     },
     "kar_c00462_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1400
     },
     "kar_c00462_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1400
     },
     "kar_c00463_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1400
     },
     "kar_c00463_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1400
     },
     "kar_c00464_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1400
     },
     "kar_c00464_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1400
     },
     "kar_c00465_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1400
     },
     "kar_c00465_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1400
+        "x": 0,
+        "y": 1500
     },
     "kar_c00466_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1500
     },
     "kar_c00468_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1500
     },
     "kar_c00469_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1500
     },
     "kar_c00469_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1500
     },
     "kar_c00471_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1500
     },
     "kar_c00472_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1500
     },
     "kar_c00473_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1500
     },
     "kar_c00473_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1500
     },
     "kar_c00474_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1500
     },
     "kar_c00474_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1500
     },
     "kar_c00505_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1500
     },
     "kar_c00505_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1500
     },
     "kar_c00506_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1500
     },
     "kar_c00506_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1500
     },
     "kar_c00507_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1500
     },
     "kar_c00507_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1500
     },
     "kar_c00508_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1500
     },
     "kar_c00508_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1500
     },
     "kar_c00509_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1500
     },
     "kar_c00510_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1500
     },
     "kar_c00532_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1500
     },
     "kar_c00532_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1500
     },
     "kar_c00533_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1500
     },
     "kar_c00533_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1500
     },
     "kar_c00536_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1500
     },
     "kar_c00536_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1500
     },
     "kar_c00538_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1500
+        "x": 0,
+        "y": 1600
     },
     "kar_c00539_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1600
     },
     "kar_c00540_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1600
     },
     "kar_c00540_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1600
     },
     "kar_c00541_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1600
     },
     "kar_c00541_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1600
     },
     "kar_c00542_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1600
     },
     "kar_c00542_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1600
     },
     "kar_c00543_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1600
     },
     "kar_c00543_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1600
     },
     "kar_c00544_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1600
     },
     "kar_c00546_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1600
     },
     "kar_c00547_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1600
     },
     "kar_c00547_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1600
     },
     "kar_c00548_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1600
     },
     "kar_c00550_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1600
     },
     "kar_c00551_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1600
     },
     "kar_c00551_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1600
     },
     "kar_c00552_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1600
     },
     "kar_c00552_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1600
     },
     "kar_c00562_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1600
     },
     "kar_c00562_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1600
     },
     "kar_c00563_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1600
     },
     "kar_c00563_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1600
     },
     "kar_c00564_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1600
     },
     "kar_c00564_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1600
     },
     "kar_c00565_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1600
     },
     "kar_c00565_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1600
+        "x": 0,
+        "y": 1700
     },
     "kar_c00566_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1700
     },
     "kar_c00567_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1700
     },
     "kar_c00574_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1700
     },
     "kar_c00574_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1700
     },
     "kar_c00575_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1700
     },
     "kar_c00575_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1700
     },
     "kar_c00576_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1700
     },
     "kar_c00576_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1700
     },
     "kar_c00577_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1700
     },
     "kar_c00578_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1700
     },
     "kar_c00579_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1700
     },
     "kar_c00582_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1700
     },
     "kar_c00582_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1700
     },
     "kar_c00583_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1700
     },
     "kar_c00583_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1700
     },
     "kar_c00584_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1700
     },
     "kar_c00584_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1700
     },
     "kar_c00585_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1700
     },
     "kar_c00585_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1700
     },
     "kar_c00587_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1700
     },
     "kar_c00588_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1700
     },
     "kar_c00595_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1700
     },
     "kar_c00595_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1700
     },
     "kar_c00596_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1700
     },
     "kar_c00597_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1700
     },
     "kar_c00599_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1700
     },
     "kar_c00599_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1700
+        "x": 0,
+        "y": 1800
     },
     "kar_c00600_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1800
     },
     "kar_c00600_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1800
     },
     "kar_c00610_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1800
     },
     "kar_c00610_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1800
     },
     "kar_c00611_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1800
     },
     "kar_c00611_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1800
     },
     "kar_c00612_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1800
     },
     "kar_c00612_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1800
     },
     "kar_c00613_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1800
     },
     "kar_c00613_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1800
     },
     "kar_c00614_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1800
     },
     "kar_c00616_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1800
     },
     "kar_c00623_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1800
     },
     "kar_c00623_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1800
     },
     "kar_c00626_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1800
     },
     "kar_c00626_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1800
     },
     "kar_c00627_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1800
     },
     "kar_c00628_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1800
     },
     "kar_c00629_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1800
     },
     "kar_c00630_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1800
     },
     "kar_c00630_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1800
     },
     "kar_c00631_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1800
     },
     "kar_c00631_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1800
     },
     "kar_c00632_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1800
     },
     "kar_c00632_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1800
     },
     "kar_c00633_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1800
     },
     "kar_c00633_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1800
+        "x": 0,
+        "y": 1900
     },
     "kar_c00634_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 1900
     },
     "kar_c00635_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 1900
     },
     "kar_c00638_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 1900
     },
     "kar_c00638_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 1900
     },
     "kar_c00639_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 1900
     },
     "kar_c00639_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 1900
     },
     "kar_c00649_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 1900
     },
     "kar_c00649_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 1900
     },
     "kar_c00650_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 1900
     },
     "kar_c00652_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 1900
     },
     "kar_c00653_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 1900
     },
     "kar_c00653_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 1900
     },
     "kar_c00655_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 1900
     },
     "kar_c00655_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 1900
     },
     "kar_c00656_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 1900
     },
     "kar_c00656_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 1900
     },
     "kar_c00657_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 1900
     },
     "kar_c00657_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 1900
     },
     "kar_c00659_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 1900
     },
     "kar_c00660_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 1900
     },
     "kar_c00663_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 1900
     },
     "kar_c00663_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 1900
     },
     "kar_c00664_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 1900
     },
     "kar_c00664_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 1900
     },
     "kar_c00667_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 1900
     },
     "kar_c00667_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 1900
     },
     "kar_c00668_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 1900
+        "x": 0,
+        "y": 2000
     },
     "kar_c00669_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 150,
         "y": 2000
     },
     "kar_c00671_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 300,
         "y": 2000
     },
     "kar_c00671_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 450,
         "y": 2000
     },
     "kar_c00672_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 600,
         "y": 2000
     },
     "kar_c00672_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 750,
         "y": 2000
     },
     "kar_c00673_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 900,
         "y": 2000
     },
     "kar_c00673_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1050,
         "y": 2000
     },
     "kar_c00674_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1200,
         "y": 2000
     },
     "kar_c00674_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1350,
         "y": 2000
     },
     "kar_c00676_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1500,
         "y": 2000
     },
     "kar_c00677_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1650,
         "y": 2000
     },
     "kar_c00679_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1800,
         "y": 2000
     },
     "kar_c00679_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 1950,
         "y": 2000
     },
     "kar_c00680_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2100,
         "y": 2000
     },
     "kar_c00680_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2250,
         "y": 2000
     },
     "kar_c00681_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2400,
         "y": 2000
     },
     "kar_c00681_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2550,
         "y": 2000
     },
     "kar_c00682_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2700,
         "y": 2000
     },
     "kar_c00684_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 2850,
         "y": 2000
     },
     "kar_c00694_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3000,
         "y": 2000
     },
     "kar_c00694_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3150,
         "y": 2000
     },
     "kar_c00695_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3300,
         "y": 2000
     },
     "kar_c00695_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3450,
         "y": 2000
     },
     "kar_c00696_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3600,
         "y": 2000
     },
     "kar_c00696_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3750,
         "y": 2000
     },
     "kar_c00697_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
+        "x": 3900,
         "y": 2000
     },
     "kar_c00697_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 2000
+        "x": 0,
+        "y": 2100
+    },
+    "kar_c00698_r18": {
+        "atlas": "atlas_taba_000.webp",
+        "x": 150,
+        "y": 2100
     },
     "kar_c00707_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 0,
+        "x": 300,
         "y": 2100
     },
     "kar_c00707_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 150,
+        "x": 450,
         "y": 2100
     },
     "kar_c00708_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 300,
+        "x": 600,
         "y": 2100
     },
     "kar_c00708_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 450,
+        "x": 750,
         "y": 2100
     },
     "kar_c00709_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 600,
+        "x": 900,
         "y": 2100
     },
     "kar_c00709_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 750,
+        "x": 1050,
         "y": 2100
     },
     "kar_c00714_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 900,
+        "x": 1200,
         "y": 2100
     },
     "kar_c00714_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1050,
+        "x": 1350,
         "y": 2100
     },
     "kar_c00716_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1200,
+        "x": 1500,
         "y": 2100
     },
     "kar_c00716_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1350,
+        "x": 1650,
         "y": 2100
     },
     "kar_c00719_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1500,
+        "x": 1800,
         "y": 2100
     },
     "kar_c00719_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1650,
+        "x": 1950,
         "y": 2100
     },
     "kar_c00721_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1800,
+        "x": 2100,
         "y": 2100
     },
     "kar_c00721_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 1950,
+        "x": 2250,
         "y": 2100
     },
     "kar_c00733_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2100,
+        "x": 2400,
         "y": 2100
     },
     "kar_c00733_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2250,
+        "x": 2550,
         "y": 2100
     },
     "kar_c00735_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2400,
+        "x": 2700,
         "y": 2100
     },
     "kar_c00735_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2550,
+        "x": 2850,
         "y": 2100
     },
     "kar_c00743_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2700,
+        "x": 3000,
         "y": 2100
     },
     "kar_c00743_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 2850,
+        "x": 3150,
         "y": 2100
     },
     "kar_c00745_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3000,
+        "x": 3300,
         "y": 2100
     },
     "kar_c00745_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3150,
+        "x": 3450,
         "y": 2100
     },
     "kar_c00746_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3300,
+        "x": 3600,
         "y": 2100
     },
     "kar_c00746_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3450,
+        "x": 3750,
         "y": 2100
     },
     "kar_c00748_1_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3600,
+        "x": 3900,
         "y": 2100
     },
     "kar_c00748_2_r18": {
         "atlas": "atlas_taba_000.webp",
-        "x": 3750,
-        "y": 2100
-    },
-    "kar_c00753_1_r18": {
-        "atlas": "atlas_taba_000.webp",
-        "x": 3900,
-        "y": 2100
-    },
-    "kar_c00753_2_r18": {
-        "atlas": "atlas_taba_000.webp",
         "x": 0,
         "y": 2200
     },
-    "kar_c00755_1_r18": {
+    "kar_c00753_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 150,
         "y": 2200
     },
-    "kar_c00755_2_r18": {
+    "kar_c00753_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 300,
         "y": 2200
     },
-    "kar_c00758_1_r18": {
+    "kar_c00755_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 450,
         "y": 2200
     },
-    "kar_c00758_2_r18": {
+    "kar_c00755_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 600,
         "y": 2200
     },
-    "kar_c00760_1_r18": {
+    "kar_c00758_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 750,
         "y": 2200
     },
-    "kar_c00760_2_r18": {
+    "kar_c00758_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 900,
         "y": 2200
     },
-    "kar_c00772_1_r18": {
+    "kar_c00760_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1050,
         "y": 2200
     },
-    "kar_c00772_2_r18": {
+    "kar_c00760_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1200,
         "y": 2200
     },
-    "kar_c00774_1_r18": {
+    "kar_c00772_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1350,
         "y": 2200
     },
-    "kar_c00774_2_r18": {
+    "kar_c00772_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1500,
         "y": 2200
     },
-    "kar_c00785_1_r18": {
+    "kar_c00774_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1650,
         "y": 2200
     },
-    "kar_c00785_2_r18": {
+    "kar_c00774_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1800,
         "y": 2200
     },
-    "kar_c00787_1_r18": {
+    "kar_c00785_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 1950,
         "y": 2200
     },
-    "kar_c00787_2_r18": {
+    "kar_c00785_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 2100,
         "y": 2200
     },
-    "kar_c00792_1_r18": {
+    "kar_c00787_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 2250,
         "y": 2200
     },
-    "kar_c00792_2_r18": {
+    "kar_c00787_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 2400,
         "y": 2200
     },
-    "kar_c00794_1_r18": {
+    "kar_c00792_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 2550,
         "y": 2200
     },
-    "kar_c00794_2_r18": {
+    "kar_c00792_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 2700,
         "y": 2200
     },
-    "kar_c00799_1_r18": {
+    "kar_c00794_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 2850,
         "y": 2200
     },
-    "kar_c00799_2_r18": {
+    "kar_c00794_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3000,
         "y": 2200
     },
-    "kar_c00801_1_r18": {
+    "kar_c00799_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3150,
         "y": 2200
     },
-    "kar_c00801_2_r18": {
+    "kar_c00799_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3300,
         "y": 2200
     },
-    "kar_c00939_1_r18": {
+    "kar_c00801_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3450,
         "y": 2200
     },
-    "kar_c00939_2_r18": {
+    "kar_c00801_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3600,
         "y": 2200
     },
-    "kar_c00955_1_r18": {
+    "kar_c00806_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3750,
         "y": 2200
     },
-    "kar_c00955_2_r18": {
+    "kar_c00806_2_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 3900,
         "y": 2200
     },
-    "kar_c00963_r18": {
+    "kar_c00939_1_r18": {
         "atlas": "atlas_taba_000.webp",
         "x": 0,
+        "y": 2300
+    },
+    "kar_c00939_2_r18": {
+        "atlas": "atlas_taba_000.webp",
+        "x": 150,
+        "y": 2300
+    },
+    "kar_c00955_1_r18": {
+        "atlas": "atlas_taba_000.webp",
+        "x": 300,
+        "y": 2300
+    },
+    "kar_c00955_2_r18": {
+        "atlas": "atlas_taba_000.webp",
+        "x": 450,
+        "y": 2300
+    },
+    "kar_c00963_r18": {
+        "atlas": "atlas_taba_000.webp",
+        "x": 600,
         "y": 2300
     }
 }
